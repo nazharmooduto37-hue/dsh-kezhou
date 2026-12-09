@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Kezhou Qiujian",
+    "description": "Select text to get an Explain / Ask bubble; the cheapest available model answers in a floating panel without writing anything into the conversation context.",
+    "detail": "docs/DETAIL.md"
+  },
+  "explain": "Explain",
+  "ask": "Ask",
+  "placeholder": "What is unclear? e.g. why the null check comes first",
+  "send": "Send",
+  "thinking": "Explaining…",
+  "failed": "Explain failed",
+  "retry": "Retry",
+  "followup": "Still unclear? Ask",
+  "note": "not added to context",
+  "more": "Ask again"
+}

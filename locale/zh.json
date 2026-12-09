@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "刻舟求剑",
+    "description": "划词弹出「解析 / 提问」，用当前最便宜的模型就地解释选中的那句话，答案只在浮层里出现，不写进对话上下文。",
+    "detail": "docs/DETAIL.md"
+  },
+  "explain": "解析",
+  "ask": "提问",
+  "placeholder": "想问什么？例如：这里为什么先判空？",
+  "send": "发送",
+  "thinking": "正在解析…",
+  "failed": "解析失败",
+  "retry": "重试",
+  "followup": "还有疑问？继续问",
+  "note": "不进对话上下文",
+  "more": "再问一句"
+}

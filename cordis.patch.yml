@@ -1,0 +1,11 @@
+- insert:
+    - id: kezhou
+      name: '@local/kezhou'
+      config:
+        # 留空 = 用 profile 当前默认模型路由（本 profile 是 deepseek-account / deepseek-flash，最便宜的一档）。
+        provider: ''
+        model: ''
+        maxTokens: 700
+        timeoutMs: 45000
+        maxSelectionChars: 4000
+        temperature: 0.3

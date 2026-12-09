@@ -1,0 +1,32 @@
+{
+  "name": "@local/kezhou",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "刻舟求剑：划词弹出「解析 / 提问」，答案只在浮层里，不进对话上下文。",
+  "keywords": ["dsh-plugin", "selection", "explain", "kezhou", "划词"],
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-layout", "@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

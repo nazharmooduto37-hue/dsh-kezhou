@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560" role="img" aria-label="划词后出现解析与提问两个选项，以及解析结果浮层">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14161c"/>
+      <stop offset="1" stop-color="#0e1015"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1040" height="560" rx="16" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1039" height="559" rx="16" fill="none" stroke="#26292f"/>
+
+  <!-- 会话气泡：助手消息 -->
+  <g font-family="'Segoe UI', system-ui, sans-serif">
+    <text x="56" y="86" fill="#7c8798" font-size="15">assistant</text>
+    <text x="56" y="124" fill="#d7dbe2" font-size="17">这里用 <tspan fill="#9db4ff">BlockAssembler</tspan> 把流式 delta 攒成整块，</text>
+    <text x="56" y="152" fill="#d7dbe2" font-size="17">块结束时随 block-end 一起送出，避免中间态泄漏到 UI。</text>
+
+    <!-- 选中高亮 -->
+    <rect x="52" y="136" width="470" height="26" rx="5" fill="#4d7cff" opacity="0.22"/>
+    <rect x="52" y="136" width="470" height="26" rx="5" fill="none" stroke="#4d7cff" stroke-opacity="0.55"/>
+
+    <!-- 划词后的小胶囊：解析 / 提问 -->
+    <g filter="url(#shadow)">
+      <rect x="536" y="168" width="150" height="38" rx="19" fill="#2a2d34" stroke="#3d424c"/>
+      <text x="563" y="193" fill="#7fa4ff" font-size="15" font-weight="600">解析</text>
+      <line x1="603" y1="180" x2="603" y2="196" stroke="#3d424c"/>
+      <text x="617" y="193" fill="#d7dbe2" font-size="15">提问</text>
+    </g>
+
+    <!-- 解析结果浮层 -->
+    <g filter="url(#shadow)">
+      <rect x="536" y="222" width="452" height="286" rx="14" fill="#1d1f25" stroke="#33373f"/>
+      <rect x="536" y="222" width="452" height="46" rx="14" fill="#22252b"/>
+      <rect x="536" y="252" width="452" height="16" fill="#22252b"/>
+      <text x="558" y="251" fill="#e8ebf0" font-size="14" font-weight="600">解析</text>
+      <text x="602" y="251" fill="#7c8798" font-size="13">BlockAssembler 把流式 delta 攒成整块…</text>
+      <text x="950" y="251" fill="#7c8798" font-size="14">×</text>
+      <line x1="536" y1="268" x2="988" y2="268" stroke="#33373f"/>
+
+      <g font-size="14.5" fill="#c9cfd9">
+        <text x="558" y="300" fill="#8fb4ff" font-weight="600">可能卡在哪</text>
+        <text x="558" y="324">“攒成整块”是按条拼接还是按窗口聚合。</text>
+
+        <text x="558" y="360" fill="#8fb4ff" font-weight="600">术语</text>
+        <text x="558" y="384">delta＝流式增量片段；block＝组装后的完整块。</text>
+
+        <text x="558" y="420" fill="#8fb4ff" font-weight="600">在整段里的作用</text>
+        <text x="558" y="444">交代增量的落点，以及成品从哪个事件送出。</text>
+
+        <text x="558" y="480" fill="#8fb4ff" font-weight="600">一句话记住</text>
+        <text x="558" y="504">增量由汇编器攒成整块，块结束时一次性交付。</text>
+      </g>
+    </g>
+
+    <text x="56" y="524" fill="#5e6878" font-size="13">答案只在这个浮层里 · 不写进对话上下文</text>
+  </g>
+</svg>

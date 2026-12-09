@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="刻舟求剑">
+  <defs>
+    <linearGradient id="kzWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d7cff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#1f3ea8" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="#14161c"/>
+  <path d="M4 45h56v5a10 10 0 0 1-10 10H14A10 10 0 0 1 4 50z" fill="url(#kzWater)" opacity="0.9"/>
+  <path d="M12 44c4-2 8-2 12 0s8 2 12 0 8-2 12 0" fill="none" stroke="#8fb4ff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M14 40 L50 40 L44 47 L20 47 Z" fill="#e8b96a"/>
+  <path d="M20 40 L20 22 M50 40 L50 22" stroke="#c99b4e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31 40 L31 26 L40 31 L31 34 Z" fill="#f4f6fb" opacity="0.92"/>
+  <path d="M24 12 L44 12" stroke="#4d7cff" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+  <circle cx="22" cy="34" r="2.6" fill="#14161c"/>
+  <path d="M16 18c2.6-3.4 6.4-5 10.6-4.4" fill="none" stroke="#7c8798" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45 20c2.2 1.4 3.6 3.6 4.1 6" fill="none" stroke="#7c8798" stroke-width="2" stroke-linecap="round"/>
+</svg>
