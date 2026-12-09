@@ -47,6 +47,16 @@ pnpm add link:<本目录绝对路径>
 
 装完 **刷新页面（F5）**，客户端插件在页面加载时装配。
 
+**C. 从 Release 安装**
+
+[Releases](https://github.com/nazharmooduto37-hue/dsh-kezhou/releases) 里有打包好的 `dsh-kezhou-1.0.0.tgz`（npm 包格式）：
+
+```bash
+pnpm add file:./dsh-kezhou-1.0.0.tgz        # 已下载到本地
+# 或者直接走 GitHub
+pnpm add github:nazharmooduto37-hue/dsh-kezhou
+```
+
 ## 配置
 
 `cordis.patch.yml` 中可改：
