@@ -9,6 +9,18 @@
 
 结果在一个悬浮卡片里流式呈现，可选中复制、可继续追问。
 
+## 桌面端（DSH Desktop）
+
+同一份包 Web 与 Desktop 通用——桌面端渲染的就是同一套 Web 前端，客户端制品按 `platform: web` 注册后同样加载。桌面端另解锁：
+
+- `Ctrl/⌘ + Shift + K`：有选区解析选区；没有选区时读剪贴板，适合从编辑器或网页复制一段再问。
+- 纯键盘：`←` `→` 切换「解析 / 提问」，`Enter` 确认，`Esc` 关闭。
+- 钉住：卡片默认钉住，点别处不关闭，滚动、改代码时答案留在屏幕上。
+- 复制：卡片头的「复制」把答案送进剪贴板（`navigator.clipboard`，失败回退 `execCommand`）。
+- 更宽卡片：520px 宽、正文 13.5px。
+
+装到 `desktop` profile：`dsh plugin --profile desktop add link:/path/to/kezhou`，重启桌面应用生效。
+
 ## 为什么它不占上下文
 
 插件分两半：

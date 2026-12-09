@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Kezhou Qiujian",
-    "description": "Select text to get an Explain / Ask bubble; the cheapest available model answers in a floating panel without writing anything into the conversation context.",
+    "description": "Select text to get an Explain / Ask bubble; the cheapest available model answers in a floating panel without writing anything into the conversation context. Works in Web and DSH Desktop, where it adds a Ctrl/Cmd+Shift+K hotkey and a pinnable card.",
     "detail": "docs/DETAIL.md"
   },
   "explain": "Explain",

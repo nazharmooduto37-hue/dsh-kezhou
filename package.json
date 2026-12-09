@@ -1,9 +1,9 @@
 {
   "name": "@local/kezhou",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "刻舟求剑：划词弹出「解析 / 提问」，答案只在浮层里，不进对话上下文。",
+  "description": "刻舟求剑：划词弹出「解析 / 提问」，答案只在浮层里，不进对话上下文。Web 与 DSH Desktop 通用。",
   "keywords": ["dsh-plugin", "selection", "explain", "kezhou", "划词"],
   "license": "MIT",
   "exports": {
@@ -19,7 +19,8 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

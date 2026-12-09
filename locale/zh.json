@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "刻舟求剑",
-    "description": "划词弹出「解析 / 提问」，用当前最便宜的模型就地解释选中的那句话，答案只在浮层里出现，不写进对话上下文。",
+    "description": "划词弹出「解析 / 提问」，用当前最便宜的模型就地解释选中的那句话，答案只在浮层里出现，不写进对话上下文。Web 与 DSH Desktop 通用，桌面端另有 Ctrl/⌘+Shift+K 快捷键与钉住卡片。",
     "detail": "docs/DETAIL.md"
   },
   "explain": "解析",

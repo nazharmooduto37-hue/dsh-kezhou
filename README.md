@@ -15,6 +15,26 @@
 
 答案在一个悬浮卡片里呈现，可选中复制；点「还有疑问？继续问」可切换成提问模式继续追问。
 
+## 桌面端（DSH Desktop）
+
+同一份包 Web 与 Desktop 通用：DSH Desktop 的界面就是同一套 Web 前端，客户端制品按 `platform: web` 注册后同样加载。桌面端另外解锁几件事：
+
+| 能力 | 触发 | 说明 |
+|---|---|---|
+| 快捷键解析 | `Ctrl/⌘ + Shift + K` | 有选区解析选区；没有选区时读剪贴板（适合从编辑器/网页复制一段再问） |
+| 纯键盘操作 | `←` `→` 切换、`Enter` 确认、`Esc` 关 | 手不用离开键盘 |
+| 钉住 | 卡片头「钉住」 | 钉住后点别处不关闭，滚动/改代码时答案留在屏幕上；桌面端默认即钉住 |
+| 复制答案 | 卡片头「复制」 | 一键进剪贴板（`navigator.clipboard`，失败回退 `execCommand`） |
+| 更宽卡片 | 自动 | 520px 宽、正文 13.5px，长答案更好读 |
+
+桌面端装到 `desktop` profile：
+
+```bash
+dsh plugin --profile desktop add link:/path/to/kezhou
+# 或装 npm 包
+dsh plugin --profile desktop add @local/kezhou
+```
+
 ## 为什么它不占上下文
 
 插件分两半：
