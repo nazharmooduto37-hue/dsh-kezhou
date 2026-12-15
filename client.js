@@ -501,7 +501,8 @@ window.__ModuleLoader__.load({
           const selection = doc.getSelection()
           if (selection === null || selection.isCollapsed) {
             const active = doc.activeElement
-            const inPanel = active instanceof Node && panelRef.current?.contains(active) === true
+            const inPanel = (panelRef.current !== null && active instanceof Node && panelRef.current.contains(active))
+              || (active instanceof Element && active.closest('[data-kezhou]') !== null)
             if (inPanel || pinnedRef.current) return
             setAnchor(null)
           }
@@ -545,7 +546,6 @@ window.__ModuleLoader__.load({
           key: 'menu',
           className: 'kz-root',
           style: placeAt(anchor.rect, menuWidth, 34),
-          ref: panelRef,
           'data-kezhou': '',
         }, h('div', { className: 'kz-menu' }, [
           h('button', {
